@@ -12,7 +12,17 @@ Through academic research and industry collaborations, I've gained experience tr
 
 ---
 
-## 💼 Experience & Current Work
+## 📫 Connect With Me
+
+I'm always interested in collaborating on projects involving **AI, machine learning, research, and software engineering**.
+
+- 📧 **Email:** [pnallapa@gmail.com](mailto:pnallapa@gmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/pratima-nallapareddy](https://www.linkedin.com/in/pratima-nallapareddy/)
+- 💻 **GitHub:** [github.com/PratimaNallapareddy](https://github.com/PratimaNallapareddy)
+
+---
+
+## 💼 Experience
 
 ### 🤖 Break Through Tech AI Fellow | 2026–2027
 
@@ -110,16 +120,6 @@ Contributing to the full-stack redevelopment of **Happy Cows**, an educational s
 ## 📜 Certifications
 
 🎓 **Machine Learning Foundations Certificate (2026)** — Cornell University
-
----
-
-## 📫 Connect With Me
-
-I'm always interested in collaborating on projects involving **AI, machine learning, research, and software engineering**.
-
-- 📧 **Email:** [pnallapa@gmail.com](mailto:pnallapa@gmail.com)
-- 💼 **LinkedIn:** [linkedin.com/in/pratima-nallapareddy](https://www.linkedin.com/in/pratima-nallapareddy/)
-- 💻 **GitHub:** [github.com/PratimaNallapareddy](https://github.com/PratimaNallapareddy)
 
 ---
 
